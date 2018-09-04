@@ -1,9 +1,9 @@
-><p align="justify">This page is a list of my personal observations while working with Paradox's scripting language and developing EVE. It's primary purpose is to serve as a reminder about both present and past issues and solutions, but I am happy if anyone else finds this useful for their own development projects.</p>
+><p align="justify">This page is a list of my personal observations while working with Paradox's scripting language and developing EVE. It's primary purpose is to serve as a reminder about both present and past issues and solutions, but I am happy if anyone else finds this useful for their own projects.</p>
 
 ### Null Variables
-I've recently discovered that variables that hold a value of **0** will not get written inside a save file when saving a game.
+I've recently discovered that when saving game, variables that hold a value of **0** will not get written inside a save file. Not only will their values not get saved, but their names as well.
 
- At first this sounds bad, but is actually good news, as we don't have to worry so much about declaring temporary local variables knowing they will essentially be erased and cease to exist on next load. However it also means that permanent custom variables that hold null values need to be manually re-declared on every load.
+At first this sounds bad, but is actually good news, as we don't have to worry so much about declaring temporary local variables knowing they will essentially be erased and cease to exist on next load. However it also means that permanent custom variables that hold null values need to be manually re-declared on every load.
 
 Undeclared variables will **not** display in GUI and cannot be used in log print commands. 
 
