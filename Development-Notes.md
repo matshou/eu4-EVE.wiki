@@ -60,3 +60,8 @@ Note how we had to declare variable _'rate_value'_ with exporting it in the loca
 The biggest downfall here however is that when it's used in scripted triggers it will get called very frequently (sometimes up to 50 times or more per day) even when not displayed in GUI. So it's important to micro-optimize them whenever possible.
 
 Read more about variable arithmetic triggers on the [paradoxwikis](https://eu4.paradoxwikis.com/Variables#Variable_Arithmetic_Trigger).
+
+***
+
+### Event AI
+When deciding which event option to choose the AI will use factors defined in `ai_chance` event block. The first factor defined sets the base chance value that is further modified by following factors in `modifier` blocks. These modifiers are multipliers that are **directly** applied to base chance value. This means that an option will never be chosen by AI if at least one respected modifier factor has a null value.
