@@ -1,4 +1,4 @@
-![](https://yooksi.github.io/eu4-EVE/assets/image/eve-banner-clear.png)
+![](https://yooksi.github.io/eu4-EVE/assets/image/eve-wiki-banner.png)
 
 ## What is EVE?
 
