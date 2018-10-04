@@ -6,4 +6,4 @@ Extended Vanilla Experience is a personal project to create a series of unoffici
 
 ### Origins
 
-Project name was borrowed from a fairly popular older [game mod](https://eu4.paradoxwikis.com/Extended_Vanilla_Experience) that had a similar concept in mind. Unfortunately it's continual development ended on 21 Oct, 2016 (version v1.18.x).
+Project name was borrowed from a fairly popular older game mod that had a similar concept in mind. Unfortunately it's continual development ended on 21 Oct, 2016 (version v1.18.x). You can still find it on [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=196181867) and [Paradoxwikis](https://eu4.paradoxwikis.com/Extended_Vanilla_Experience).
