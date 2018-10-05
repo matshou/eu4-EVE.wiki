@@ -65,3 +65,20 @@ Read more about variable arithmetic triggers on the [paradoxwikis](https://eu4.p
 
 ### Event AI
 When deciding which event option to choose the AI will use factors defined in `ai_chance` event block. The first factor defined sets the base chance value that is further modified by following factors in `modifier` blocks. These modifiers are multipliers that are **directly** applied to base chance value. This means that an option will never be chosen by AI if at least one respected modifier factor has a null value.
+
+***
+
+### Tag List
+In our context a tag list is a list of important keywords used in code structure that either store information or encapsulate parts of code, like methods, variables or classes being a simple example. The list is compiled by parsing currently loaded files searching for custom tags with user defined regex rules and displays results in a dockable window. Notepad++ offers two tag list systems that can make our development much easier: 
+
+- [Cookifier](https://sourceforge.net/projects/sourcecookifier/): an old yet powerful and highly customizable plugin with GUI support. 
+- [FunctionList](https://notepad-plus-plus.org/features/function-list.html): Notepad's similar but less powerful native system used exclusively for classes and functions. 
+
+In both cases we get full control over regex definitions and out of the box support for popular programming languages, however notepad's native FunctionList only supports class and function members and does so in a very static way where we are unable customize them. Cookifier on the other hand allows us to have more then 50 tag types to display in addition to having a great deal of customization options. Tag types can be modified by changing their icon, text color and order in which they appear in treeview. It also comes with a GUI, a welcome change to working in the dark.
+
+With that said Cookifier clearly sounds like a preferred choice for most people, however it comes with some important limitations: 
+
+- It is only available for _x32_ bit versions of Notepad++, so if you are using a _x64_ bit version you will either have to downgrade your installation or have a separate version manually installed somewhere on your drive.
+- It is no longer being updated, which means that it could suddenly become unusable in the future.
+- Not very user friendly due to a lack of documentation and a moderately sharper learning curve.
+- Not all regex syntax and keywords will work properly (though most will).
