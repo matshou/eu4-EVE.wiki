@@ -82,3 +82,5 @@ With that said Cookifier clearly sounds like a preferred choice for most people,
 - It is no longer being updated, which means that it could suddenly become unusable in the future.
 - Not very user friendly due to a lack of documentation and a moderately sharper learning curve.
 - Not all regex syntax and keywords will work properly (though most will).
+
+Current implementation can be seen [here](https://github.com/yooksi/eu4-EVE/issues/28).
