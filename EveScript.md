@@ -2,9 +2,9 @@
 
 ### Syntax Highlighting
 
-Eve uses a custom [User Defined Language](http://docs.notepad-plus-plus.org/index.php/User_Defined_Languages), a feature exclusive to Notepad++ that enables syntax highlighting. Both Paradox native and Eve Syntaxes including important keywords, comments and numbers will be highlighted in soft colors to give us a better overview of our code. Syntax colors might seem washed out and difficult to see at first, but these gradients were chosen for their neutral qualities that will not cause too much strain on your eyes if you are not use to looking at code for prolonged periods of time. The overall color theme was inspired by syntax coloring used in Eclipse, the most widely used Java IDE.
+Eve uses a custom [User Defined Language](http://docs.notepad-plus-plus.org/index.php/User_Defined_Languages), a feature exclusive to Notepad++ that enables syntax highlighting. Both Paradox native and Eve Syntaxes including important keywords, comments and numbers will be highlighted in soft colors to give us a better overview of our code. Syntax colors might seem washed out and difficult to see at first, but these gradients were chosen for their neutral qualities that will not cause too much strain on your eyes if you are not use to looking at code for prolonged periods of time. The overall color theme was inspired by syntax coloring used in Eclipse, the most widely used Java IDE.  
 
-_The following table shows syntax elements and highlighting colors used to display them:_
+***
 
 Element Name | Element Description |  Foreground Color | Default Font |
 ------------ | --------------------|:-------------------:|:--------------:|
@@ -22,3 +22,7 @@ Parameters | Used to pass arguments in code blocks. | ![](https://yooksi.github.
 Scopes | The context that conditions and commands are used in ([§](https://eu4.paradoxwikis.com/Scopes)). | ![](https://yooksi.github.io/eu4-EVE/images/keywords/scopes.png) | **9px**
 Single-line comment | A comment that spans a single line _(#)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/comments-single.png) | 9px
 Strings | A sequence of characters captured with quotation marks. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/strings.png) | 9px
+
+***
+
+You can change syntax color values in UDL manually by pressing the _"Styler"_ button above the category you want to change the color for. The new style will be automatically applied after you click OK to confirm your changes, and you will be able to see them right away. The UDL interface can be accessed in `Language -> Define your language`.
