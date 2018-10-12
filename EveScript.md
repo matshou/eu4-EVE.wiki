@@ -26,3 +26,5 @@ Strings | A sequence of characters captured with quotation marks. | ![](https://
 ***
 
 You can change syntax color values in UDL manually by pressing the _"Styler"_ button above the category you want to change the color for. The new style will be automatically applied after you click OK to confirm your changes, and you will be able to see them right away. The UDL interface can be accessed in `Language -> Define your language`.
+
+In addition to helping us navigate our code, syntax highlighting is also helping us avoid common formatting mistakes. For example: an incomplete or outright wrongly formatted syntax will not be highlighted with an expected color; a missing quotation mark around designated strings will turn every following text blue; modifier and trigger names of values that cannot be exported used in export context will not be highlighted etc. Just remember that using color association is always a preferred method of analyzing and constructing your code.
