@@ -1,5 +1,4 @@
->EveScript is an elegant code module for Paradox scripting language used in Europa Universalis IV.  
-It can also be described as a small scripting sub-language with it's own formatting standards.
+>EveScript is an elegant code module for Paradox scripting language used in Europa Universalis IV. It can also be described as a small scripting sub-language with it's own formatting standards.
 
 ### Syntax Highlighting
 
@@ -8,5 +7,17 @@ Eve uses a custom [User Defined Language](http://docs.notepad-plus-plus.org/inde
 _The following table shows syntax elements and the respected highlighting colors used to display them:_
 
 Element Name | Element Description |  Foreground Color | Default Font |
------------- | --------------------|:-------------------:|--------------:|
-Main Keywords | Keyword used to open important code blocks | ![](https://yooksi.github.io/eu4-EVE/images/main_keywords.png)| **Bold**-10px
+------------ | --------------------|:-------------------:|:--------------:|
+Annotations | A Tag attached to method documentation _(@<tag>)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/annotations.png) | 9px
+Conditions | Relational expression used for validation ([§](https://eu4.paradoxwikis.com/Conditions)). | ![](https://yooksi.github.io/eu4-EVE/images/keywords/conditions.png) | 9px
+Identifiers | Method arguments represented as variables. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/identifiers.png) | 9px
+Important comment | A comment that should stand out _(&ast;! !&ast;)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/comments-red.png) | 10px
+Main Keywords | Keyword used for important code blocks. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/main.png) | **10px**
+Methods | Prefix keyword for EVE methods. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/methods.png) | **9px**
+Modifiers | Value that affects various scope attributes ([§](https://eu4.paradoxwikis.com/Modifier_list)). | ![](https://yooksi.github.io/eu4-EVE/images/keywords/modifiers.png) | 9px
+Multi-line comment | A comment that spans more than one line _(/* */)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/comments-multi.png) | 10px
+Numbers | A sequence of digits _(0-9)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/strings.png) | 10px
+Parameters | Used to pass arguments in code blocks. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/parameters.png) | 10px
+Scopes | The context that conditions and commands are used in ([§](https://eu4.paradoxwikis.com/Scopes)). | ![](https://yooksi.github.io/eu4-EVE/images/keywords/scopes.png) | **9px**
+Single-line comment | A comment that spans a single line _(#)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/comments-single.png) | 9px
+Strings | A sequence of characters captured with quotation marks. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/strings.png) | 9px
