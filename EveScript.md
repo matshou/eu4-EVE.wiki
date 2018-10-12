@@ -17,6 +17,7 @@ Methods | Prefix keyword for EVE methods. | ![](https://yooksi.github.io/eu4-EVE
 Modifiers | Value that affects various scope attributes ([§](https://eu4.paradoxwikis.com/Modifier_list)). | ![](https://yooksi.github.io/eu4-EVE/images/keywords/modifiers.png) | 9px
 Multi-line comment | A comment that spans more than one line _(/* */)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/comments-multi.png) | 10px
 Numbers | A sequence of digits. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/strings.png) | 10px
+Operators | Relational expression for code blocks. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/conditions.png) | **9px**
 Parameters | Used to pass arguments in code blocks. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/parameters.png) | 10px
 Scopes | The context that conditions and commands are used in ([§](https://eu4.paradoxwikis.com/Scopes)). | ![](https://yooksi.github.io/eu4-EVE/images/keywords/scopes.png) | **9px**
 Single-line comment | A comment that spans a single line _(#)_. | ![](https://yooksi.github.io/eu4-EVE/images/keywords/comments-single.png) | 9px
