@@ -1,8 +1,8 @@
 | Emoji | Raw Emoji Code | Type | Description |
 |-------|----------------|------|-------------|
 :heavy_plus_sign: | `:heavy_plus_sign:` | `add` | add new **project files**
-:heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | remove existing **project files**
-:x: | `:x:` | `remove` | remove game or code elements
+:heavy_minus_sign: | `:heavy_minus_sign:`| `delete` | delete existing **project files**
+:fire: | `:fire:` | `remove` | remove game or code elements
 :star: | `:star:` | `feature` | add new **feature**
 :battery: | `:battery:` | `modifier` | tweak game **modifiers**
 :guardsman: | `:guardsman:` | `army` | game changes affecting **army**
@@ -20,3 +20,4 @@
 :bookmark: | `:bookmark:` | `bookmark` | releases or version tags
 :beetle: | `:beetle:` | `bug` | fix bug 
 :recycle: | `:recycle:` | `refactor` | do code refactoring/cleanup
+:speaker: | `:speaker:` | `log` | update game/mod logging
