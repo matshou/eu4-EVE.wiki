@@ -17,6 +17,7 @@
 :art: | `:art:` | `format` | improve code format/structure
 :white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
 :memo: | `:memo:` | `document` | write project documentation
+:bulb: | `:bulb:` | `document` | write source code documentation
 :bookmark: | `:bookmark:` | `bookmark` | releases or version tags
 :beetle: | `:beetle:` | `bug` | fix bug 
 :recycle: | `:recycle:` | `refactor` | do code refactoring/cleanup
