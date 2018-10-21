@@ -11,8 +11,9 @@
 :wrench: | `:wrench:` | `config` | change define **configuration** values
 :hammer: | `:hammer:` | `building` | change or add new **building**
 :diamonds: | `:diamonds:` | `estate` | game changes affecting **estates**
-:pencil: | `:pencil:` | `change` | do **minor** code **changes/fixes**
+:pencil2: | `:pencil2:` | `change` | do **minor** code **changes/fixes**
 :construction_worker: | `:construction_worker:` | `restructure` | do **architectural** refactoring
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
 :art: | `:art:` | `format` | improve code format/structure
 :white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
+:memo: | `:memo:` | `document` | write project documentation
