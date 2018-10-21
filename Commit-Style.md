@@ -23,3 +23,4 @@
 :recycle: | `:recycle:` | `refactor` | do code refactoring/cleanup
 :speaker: | `:speaker:` | `log` | update game/mod logging
 :construction: | `:construction:` | `wip` | work in progress commit
+:scroll: | `:scroll:` | `event` | add/change game event
