@@ -15,3 +15,4 @@
 :construction_worker: | `:construction_worker:` | `restructure` | do **architectural** refactoring
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
 :art: | `:art:` | `format` | improve code format/structure
+:white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
