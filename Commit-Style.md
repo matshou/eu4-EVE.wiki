@@ -10,3 +10,4 @@
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
 :wrench: | `:wrench:` | `config` | **change** define configuration values
 :hammer: | `:hammer:` | `building` | **change** or **add** new building
+:diamonds: | `:diamonds:` | `estate` | game changes affecting estates
