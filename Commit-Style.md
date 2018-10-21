@@ -6,3 +6,4 @@
 :battery: | `:battery:` | `modifier` | **tweak** game modifiers
 :guardsman: | `:guardsman:` | `leader` | game changes affecting leaders
 :arrow_up: | `:arrow_up:` | `update` | update mod to **new** game **version**
+:blue_book: | `:blue_book:` | `state` | game changes affecting states
