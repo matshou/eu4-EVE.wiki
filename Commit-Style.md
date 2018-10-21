@@ -8,3 +8,4 @@
 :guardsman: | `:guardsman:` | `army` | game changes affecting army
 :arrow_up: | `:arrow_up:` | `update` | update mod to **new** game **version**
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
+:wrench: | `:wrench:` | `config` | **change** define configuration values
