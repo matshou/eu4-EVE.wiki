@@ -26,3 +26,4 @@
 :scroll: | `:scroll:` | `event` | add/change game event
 :books: | `:books:` | `policy` | game changes affecting policies
 :truck: | `:truck:` | `move` | move or rename files
+:zap: | `:zap:` | `improvement` | update backwards-compatible feature
