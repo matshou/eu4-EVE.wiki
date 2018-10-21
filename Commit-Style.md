@@ -11,3 +11,4 @@
 :wrench: | `:wrench:` | `config` | **change** define configuration values
 :hammer: | `:hammer:` | `building` | **change** or **add** new building
 :diamonds: | `:diamonds:` | `estate` | game changes affecting estates
+:pencil2: | `:pencil2:` | `typo` | **fix** code and localization typos
