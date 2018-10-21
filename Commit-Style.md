@@ -11,6 +11,6 @@
 :wrench: | `:wrench:` | `config` | change define **configuration** values
 :hammer: | `:hammer:` | `building` | change or add new **building**
 :diamonds: | `:diamonds:` | `estate` | game changes affecting **estates**
-:pencil2: | `:pencil2:` | `typo` | fix code and localization **typos**
+:pencil: | `:pencil:` | `change` | do **minor** code **changes/fixes**
 :construction_worker: | `:construction_worker:` | `restructure` | do **architectural** refactoring
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
