@@ -21,3 +21,4 @@
 :beetle: | `:beetle:` | `bug` | fix bug 
 :recycle: | `:recycle:` | `refactor` | do code refactoring/cleanup
 :speaker: | `:speaker:` | `log` | update game/mod logging
+:construction: | `:construction:` | `wip` | work in progress commit
