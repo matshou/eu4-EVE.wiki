@@ -2,6 +2,7 @@
 |-------|----------------|------|-------------|
 :heavy_plus_sign: | `:heavy_plus_sign:` | `add` | **add** new project files
 :heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | **remove** existing project files
+:x: | `:x:` | `remove` | **remove** game or code elements
 :star: | `:star:` | `feature` | **add** new feature
 :battery: | `:battery:` | `modifier` | **tweak** game modifiers
 :guardsman: | `:guardsman:` | `leader` | game changes affecting leaders
