@@ -24,3 +24,4 @@
 :speaker: | `:speaker:` | `log` | update game/mod logging
 :construction: | `:construction:` | `wip` | work in progress commit
 :scroll: | `:scroll:` | `event` | add/change game event
+:books:| `:books:` | `policy` | game changes affecting policies
