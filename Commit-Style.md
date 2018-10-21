@@ -1,16 +1,16 @@
 | Emoji | Raw Emoji Code | Type | Description |
 |-------|----------------|------|-------------|
-:heavy_plus_sign: | `:heavy_plus_sign:` | `add` | **add** new project files
-:heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | **remove** existing project files
-:x: | `:x:` | `remove` | **remove** game or code elements
-:star: | `:star:` | `feature` | **add** new feature
-:battery: | `:battery:` | `modifier` | **tweak** game modifiers
-:guardsman: | `:guardsman:` | `army` | game changes affecting army
-:arrow_up: | `:arrow_up:` | `update` | update mod to **new** game **version**
-:blue_book: | `:blue_book:` | `state` | game changes affecting states
-:wrench: | `:wrench:` | `config` | **change** define configuration values
-:hammer: | `:hammer:` | `building` | **change** or **add** new building
-:diamonds: | `:diamonds:` | `estate` | game changes affecting estates
-:pencil2: | `:pencil2:` | `typo` | **fix** code and localization typos
-:construction_worker: | `:construction_worker:` | `restructure` | **do** architectural refactoring
-:speech_balloon: | `:speech_balloon:` | `localisation` | update text and literals
+:heavy_plus_sign: | `:heavy_plus_sign:` | `add` | add new **project files**
+:heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | remove existing **project files**
+:x: | `:x:` | `remove` | remove game or code elements
+:star: | `:star:` | `feature` | add new **feature**
+:battery: | `:battery:` | `modifier` | tweak game **modifiers**
+:guardsman: | `:guardsman:` | `army` | game changes affecting **army**
+:arrow_up: | `:arrow_up:` | `update` | update mod to new **game version**
+:blue_book: | `:blue_book:` | `state` | game changes affecting **states**
+:wrench: | `:wrench:` | `config` | change define **configuration** values
+:hammer: | `:hammer:` | `building` | change or add new **building**
+:diamonds: | `:diamonds:` | `estate` | game changes affecting **estates**
+:pencil2: | `:pencil2:` | `typo` | fix code and localization **typos**
+:construction_worker: | `:construction_worker:` | `restructure` | do **architectural** refactoring
+:speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
