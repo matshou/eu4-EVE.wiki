@@ -19,3 +19,4 @@
 :memo: | `:memo:` | `document` | write project documentation
 :bookmark: | `:bookmark:` | `bookmark` | releases or version tags
 :beetle: | `:beetle:` | `bug` | fix bug 
+:recycle: | `:recycle:` | `refactor` | do code refactoring
