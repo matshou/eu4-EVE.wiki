@@ -13,3 +13,4 @@
 :diamonds: | `:diamonds:` | `estate` | game changes affecting estates
 :pencil2: | `:pencil2:` | `typo` | **fix** code and localization typos
 :construction_worker: | `:construction_worker:` | `restructure` | **do** architectural refactoring
+:speech_balloon: | `:speech_balloon:` | `localisation` | update text and literals
