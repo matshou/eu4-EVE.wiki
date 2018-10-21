@@ -17,3 +17,4 @@
 :art: | `:art:` | `format` | improve code format/structure
 :white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
 :memo: | `:memo:` | `document` | write project documentation
+:bookmark: | `:bookmark:` | `bookmark` | releases or version tags
