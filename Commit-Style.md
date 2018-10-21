@@ -3,3 +3,4 @@
 :heavy_plus_sign: | `:heavy_plus_sign:` | `add` | **add** new project files
 :heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | **remove** existing project files
 :star: | `:star:` | `feature` | **add** new feature
+:battery: | `:battery:` | `modifier` | **tweak** game modifiers
