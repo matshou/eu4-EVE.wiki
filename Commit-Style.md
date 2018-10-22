@@ -22,7 +22,17 @@
 :memo: | `:memo:` | `document` | write **project** documentation
 :bulb: | `:bulb:` | `document` | write **source code** documentation
 :game_die: | `:game_die:` | `modifier` | change game modifiers
-:guardsman: | `:guardsman:` | `army` | game changes affecting army
+:guardsman: | `:guardsman:` | `army` | change military modifiers
+:anchor: | `:anchor:` | `navy | change navy modifiers
+:dove: | `:dove:` | `diplomacy` | change diplomatic modifiers
+:moneybag: | `:moneybag:` | `economy` | change economy modifiers
+:crown: | `:crown:` | `court` | change crown modifiers
+:tophat: | `:tophat:` | `government` | change government modifiers
+:performing_arts: | `:performing_arts:` | `culture` | change culture modifiers
+:balance_scale: | `:balance_scale:` | `stability` | change stability modifiers
+:pray: | `:pray:` | `religion` | change religion modifiers
+:mag: | `:mag:` | `espionage` | change espionage modifiers
+:handshake: | `:handshake:` | `trade` | change trade modifiers
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
 :house: | `:house:` | `building` | change or add building
 :diamonds: | `:diamonds:` | `estate` | game changes affecting estates
