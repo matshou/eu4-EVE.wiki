@@ -5,6 +5,7 @@
 :recycle: | `:recycle:` | `refactor` | do code **refactoring/cleanup**
 :art: | `:art:` | `format` | improve code **format/structure**
 :truck: | `:truck:` | `move` | move or rename files
+:arrow_right: | `:arrow_right:` | `migrate` | move code to new file
 :wrench: | `:wrench:` | `config` | configure **mod/define** values
 :pencil2: | `:pencil2:` | `change` | do **minor** code **changes/fixes**
 :arrow_up: | `:arrow_up:` | `update` | update mod to new **game version**
