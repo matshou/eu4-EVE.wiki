@@ -12,14 +12,14 @@
 :arrow_up: | `:arrow_up:` | `update` | update mod to new **game version**
 :construction_worker: | `:construction_worker:` | `restructure` | do **architectural** refactoring
 :construction: | `:construction:` | `wip` | work in progress commit
-:zap: | `:zap:` | `improvement` | update mod **framework**
-:beetle: | `:beetle:` | `bug` | fix **reported bug**
+:star: | `:star:` | `feature` | implement new **framework** feature
+:zap: | `:zap:` | `improvement` | update mod **framework** feature
+:beetle: | `:beetle:` | `bugfix` | fix **reported bug**
 :bookmark: | `:bookmark:` | `bookmark` | mark **release** or version **tag**
 :white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
 :lipstick: | `:lipstick:` | `gui` | customize game GUI
 :memo: | `:memo:` | `document` | write **project** documentation
 :bulb: | `:bulb:` | `document` | write **source code** documentation
-:star: | `:star:` | `feature` | add new **framework** feature
 :game_die: | `:game_die:` | `modify` | add/modify game **feature/effect**
 :battery: | `:battery:` | `modifier` | **tweak** game modifiers
 :guardsman: | `:guardsman:` | `army` | game changes affecting army
