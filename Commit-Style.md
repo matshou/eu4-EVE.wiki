@@ -21,8 +21,7 @@
 :lipstick: | `:lipstick:` | `gui` | customize game GUI
 :memo: | `:memo:` | `document` | write **project** documentation
 :bulb: | `:bulb:` | `document` | write **source code** documentation
-:game_die: | `:game_die:` | `modify` | add/modify game **feature/effect**
-:battery: | `:battery:` | `modifier` | **tweak** game modifiers
+:game_die: | `:game_die:` | `modifier` | change game modifiers
 :guardsman: | `:guardsman:` | `army` | game changes affecting army
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
 :house: | `:house:` | `building` | change or add building
