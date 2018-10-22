@@ -14,7 +14,7 @@
 :construction: | `:construction:` | `wip` | work in progress commit
 :star: | `:star:` | `feature` | implement new **framework** feature
 :zap: | `:zap:` | `improvement` | update mod **framework** feature
-:sparkles:  | `:sparkles:` | `effect` | implement new **game effect**
+:sparkles:  | `:sparkles:` | `effect` | add/remove **game effect**
 :nut_and_bolt: | `:nut_and_bolt:` | `mechanic` | update mod **game mechanic**
 :beetle: | `:beetle:` | `bugfix` | fix **reported bug**
 :bookmark: | `:bookmark:` | `bookmark` | mark **release** or version **tag**
