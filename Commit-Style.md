@@ -22,7 +22,7 @@
 :battery: | `:battery:` | `modifier` | **tweak** game modifiers
 :guardsman: | `:guardsman:` | `army` | game changes affecting army
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
-:hammer: | `:hammer:` | `building` | change or add new building
+:house: | `:house:` | `building` | change or add building
 :diamonds: | `:diamonds:` | `estate` | game changes affecting estates
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
 :speaker: | `:speaker:` | `log` | update game/mod logging
