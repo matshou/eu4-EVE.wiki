@@ -27,3 +27,4 @@
 :books: | `:books:` | `policy` | game changes affecting policies
 :truck: | `:truck:` | `move` | move or rename files
 :zap: | `:zap:` | `improvement` | update backwards-compatible feature
+:lipstick: | `:lipstick:` | `gui` | customize game GUI
