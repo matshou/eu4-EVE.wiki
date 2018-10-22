@@ -28,3 +28,4 @@
 :truck: | `:truck:` | `move` | move or rename files
 :zap: | `:zap:` | `improvement` | update backwards-compatible feature
 :lipstick: | `:lipstick:` | `gui` | customize game GUI
+:game_die: | `:game_die:` | `modify` | modify game feature/effect
