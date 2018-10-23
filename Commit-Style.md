@@ -21,6 +21,7 @@
 :lipstick: | `:lipstick:` | `gui` | customize game GUI
 :memo: | `:memo:` | `document` | write **project** documentation
 :bulb: | `:bulb:` | `document` | write **source code** documentation
+:speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
 :speaker: | `:speaker:` | `log` | add **logging** entries
 :mute: | `:mute:` | `log` | remove **logging **entries
 :round_pushpin: | `:round_pushpin:` | `trigger` | add/update **scripted triggers**
@@ -42,4 +43,3 @@
 :bow: | `:bow:` | `estate` | change estate modifiers
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
 :house: | `:house:` | `building` | change or add building
-:speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
