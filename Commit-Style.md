@@ -25,18 +25,18 @@ Clean: tax rate code
 The subject text should follow these formatting guidelines:
 
 - Capitalize first word in `<subject>`.
-- Do not end the first line with a period.
+- Do **not** end the first line with a period.
 - Describe your changes in **imperative mood**, as if you are giving orders to the codebase to change its behavior, e.g. "Fix an internal error" instead of "Fixed an internal error". 
 - Try to make sure your explanation can be understood without external resources.
 
 ### Commit Body
 
-The commit body is used to shortly explain the _what_, _why_ and _how_. Text spanning longer then a couple of lines should be placed in an issue and referenced in the footer. This commit element is optional and should only be used in the following situations:
+The commit body is used to **shortly** explain the _what_, _why_ and _how_. Text spanning longer then a couple of lines should be placed in an issue and referenced in the footer. This commit element is **optional** and should only be used in the following situations:
 
 - The diff log is too complex to quickly communicate the changes. 
 - There is a reason to communicate the motivation behind the changes.
 
-When the commit is implementing complex and important changes the body should provide a meaningful commit message, which:
+When the commit is implementing complex and important changes the body should provide a **meaningful** commit message, which:
 
 - Explains the problem the change tries to solve, i.e. what is wrong with the current code without the change.
 - Justifies the way the change solves the problem, i.e. why the result with the change is better.
@@ -60,13 +60,15 @@ Note that if the commit is in a non-default branch, the issue will remain open a
 - To use the advantages of this commit style you will need a Git client like [Github Desktop](https://desktop.github.com/) that supports emoji's. Otherwise the emoji's will be displayed like this `:smile:` instead of :smile:.  
 - Read more about official Git formatting guidelines [here](https://git.kernel.org/pub/scm/git/git.git/tree/Documentation/SubmittingPatches?id=HEAD#n133).
 
+***
+
 # Emoji List
 | Emoji | Raw Emoji Code | Type | Description |
 |-------|----------------|------|-------------|
 :heavy_plus_sign: | `:heavy_plus_sign:` | `add` | add new game/project files 
-:heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | remove existing game/project files
+:heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | remove old game/project files
 :abc: | `:abc:` | `rename` | rename variables or methods
-:recycle: | `:recycle:` | `refactor` | do code **refactoring/cleanup**
+:recycle: | `:recycle:` | `refactor` | do code **cleanup**
 :art: | `:art:` | `format` | improve code **format/structure**
 :truck: | `:truck:` | `move` | move or rename files
 :arrow_right: | `:arrow_right:` | `migrate` | move code to new file
