@@ -1,3 +1,14 @@
+## Table of Contents
+- [Introduction](#introduction)
+- [Message Format](#message-format)
+- [Commit Header](#commit-header)
+- [Commit Body](#commit-body)
+- [Commit Footer](#commit-footer)
+- [Notes](#notes)
+- [Emoji List](#emoji-list)
+
+## Introduction
+
 Eve follows a custom commit style to provide **standardized workflow**, improved **readability** of commit history and **fun**! Unlike the standard commit convention that uses category keywords to help recognize relevant commit, we're using emojis. Using emojis on commit messages provides an easier way of identifying the purpose or intention of a commit with only looking at the emojis used.
 
 This commit style is usually avoided in more serious and professional software development projects due to a lack of cross-compatibility, however it works pretty well in more casual projects like this.
