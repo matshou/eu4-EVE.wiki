@@ -33,9 +33,9 @@
 :pray: | `:pray:` | `religion` | change religion modifiers
 :mag: | `:mag:` | `espionage` | change espionage modifiers
 :handshake: | `:handshake:` | `trade` | change trade modifiers
+:bow: | `:bow:` | `estate` | change estate modifiers
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
 :house: | `:house:` | `building` | change or add building
-:diamonds: | `:diamonds:` | `estate` | game changes affecting estates
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
 :speaker: | `:speaker:` | `log` | update game/mod logging
 :scroll: | `:scroll:` | `event` | add/change game event
