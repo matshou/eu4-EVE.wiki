@@ -13,7 +13,7 @@
 :pencil2: | `:pencil2:` | `change` | do **minor** code **changes/fixes**
 :arrow_up: | `:arrow_up:` | `update` | update mod to new **game version**
 :rocket: | `:rocket:` | `deploy` | deploy project **website**
-:see_no_evil: | `:see_no_evil:` | `gitignore | add or update **gitignore** file
+:see_no_evil: | `:see_no_evil:` | `gitignore` | add or update **gitignore** file
 :construction_worker: | `:construction_worker:` | `restructure` | do **architectural** refactoring
 :construction: | `:construction:` | `wip` | work in progress commit
 :star: | `:star:` | `feature` | implement new **framework** feature
