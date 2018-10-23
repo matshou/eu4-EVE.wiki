@@ -1,3 +1,8 @@
+## About
+
+Eve follows a custom commit style to provide **standardized workflow**, improved **readability** of commit history and **fun**! It was inspired by [Gitmoji](https://gitmoji.carloscuesta.me/), [Angular Style Conventions](https://github.com/kazupon/git-commit-message-convention) and [Git Commit Message StyleGuide](https://github.com/slashsbin/styleguide-git-commit-message).
+
+# Emoji List
 | Emoji | Raw Emoji Code | Type | Description |
 |-------|----------------|------|-------------|
 :heavy_plus_sign: | `:heavy_plus_sign:` | `add` | add new game/project files 
