@@ -2,6 +2,32 @@
 
 Eve follows a custom commit style to provide **standardized workflow**, improved **readability** of commit history and **fun**! It was inspired by [Gitmoji](https://gitmoji.carloscuesta.me/), [Angular Style Conventions](https://github.com/kazupon/git-commit-message-convention) and [Git Commit Message StyleGuide](https://github.com/slashsbin/styleguide-git-commit-message).
 
+## Message Format
+
+```
+<type> <subtype?> <subject>
+
+<body>
+
+<footer>
+```
+
+Every commit header should start with up to two emojis indicating the commit's **type** and **subtype** followed by subject text. The _subtype_ emoji should be used sparingly and only in situations where we really need it. Here's a few examples of when to use it:
+
+- :arrow_right: :heavy_plus_sign: `Migrating code to a new file`  
+- :children_crossing: :star: `Implement new user feature `
+
+The commit body is used to explain the _why_ and _how_. It is optional and should only be used in the following situations:
+
+- The diff log is too complex to quickly communicate the changes. 
+- There is a reason to communicate the motivation behind the changes.
+
+Alternatively you can write the commit type followed by a semicolon:
+```
+Format: core methods
+Clean: tax rate code 
+```
+
 # Emoji List
 | Emoji | Raw Emoji Code | Type | Description |
 |-------|----------------|------|-------------|
