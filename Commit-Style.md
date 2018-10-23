@@ -38,7 +38,7 @@ The commit body is used to shortly explain the _what_, _why_ and _how_. Text spa
 - The diff log is too complex to quickly communicate the changes. 
 - There is a reason to communicate the motivation behind the changes.
 
-The body should provide a meaningful commit message, which:
+When the commit is implementing complex and important changes the body should provide a meaningful commit message, which:
 
 - Explains the problem the change tries to solve, i.e. what is wrong with the current code without the change.
 - Justifies the way the change solves the problem, i.e. why the result with the change is better.
@@ -51,6 +51,11 @@ The commit footer is used to attach references to issues and other commits:
 Resolves: #10
 See: 50b7a68
 ```
+
+### Notes
+
+- To use the advantages of this commit style you will need a Git client like [Github Desktop](https://desktop.github.com/) that supports emoji's. Otherwise the emoji's will be displayed like this `:smile:` instead of :smile:.  
+- Read more about official Git formatting guidelines [here](https://git.kernel.org/pub/scm/git/git.git/tree/Documentation/SubmittingPatches?id=HEAD#n133).
 
 # Emoji List
 | Emoji | Raw Emoji Code | Type | Description |
