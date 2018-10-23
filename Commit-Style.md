@@ -2,6 +2,7 @@
 |-------|----------------|------|-------------|
 :heavy_plus_sign: | `:heavy_plus_sign:` | `add` | add new game/project files 
 :heavy_minus_sign: | `:heavy_minus_sign:`| `remove` | remove existing game/project files
+:abc: | `:abc:` | `rename` | rename variables or methods
 :recycle: | `:recycle:` | `refactor` | do code **refactoring/cleanup**
 :art: | `:art:` | `format` | improve code **format/structure**
 :truck: | `:truck:` | `move` | move or rename files
