@@ -37,7 +37,7 @@
 :ribbon: | `:ribbon:` | `decision` | add/update game **decisions**
 :game_die: | `:game_die:` | `modifier` | change game modifiers
 :guardsman: | `:guardsman:` | `army` | change military modifiers
-:anchor: | `:anchor:` | `navy | change navy modifiers
+:anchor: | `:anchor:` | `navy` | change navy modifiers
 :dove: | `:dove:` | `diplomacy` | change diplomatic modifiers
 :moneybag: | `:moneybag:` | `economy` | change economy modifiers
 :crown: | `:crown:` | `court` | change crown modifiers
