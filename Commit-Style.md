@@ -20,7 +20,9 @@
 :beetle: | `:beetle:` | `bugfix` | fix **reported bug**
 :bookmark: | `:bookmark:` | `bookmark` | mark **release** or version **tag**
 :white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
-:lipstick: | `:lipstick:` | `gui` | customize game GUI
+:lipstick: | `:lipstick:` | `gui` | customize **game** GUI
+:icecream: | `:icecream:` | `vanilla` | add vanilla **files**
+:bento: | `:bento:` | `asset` | add/update mod assets
 :children_crossing: | `:children_crossing:` | `usability` | improve user experience
 :memo: | `:memo:` | `document` | write **project** documentation
 :bulb: | `:bulb:` | `document` | write **source code** documentation
