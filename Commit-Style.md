@@ -1,4 +1,8 @@
-Eve follows a custom commit style to provide **standardized workflow**, improved **readability** of commit history and **fun**! It was inspired by [Gitmoji](https://gitmoji.carloscuesta.me/), [Angular Style Conventions](https://github.com/kazupon/git-commit-message-convention) and [Git Commit Message StyleGuide](https://github.com/slashsbin/styleguide-git-commit-message).
+Eve follows a custom commit style to provide **standardized workflow**, improved **readability** of commit history and **fun**! Unlike the standard commit convention that uses category keywords to help recognize relevant commit, we're using emojis. Using emojis on commit messages provides an easier way of identifying the purpose or intention of a commit with only looking at the emojis used.
+
+This commit style is usually avoided in more serious and professional software development projects due to a lack of cross-compatibility, however it works pretty well in more casual projects like this.
+
+Inspired by [Gitmoji](https://gitmoji.carloscuesta.me/), [Angular Style Conventions](https://github.com/kazupon/git-commit-message-convention) and [Git Commit Message StyleGuide](https://github.com/slashsbin/styleguide-git-commit-message).
 
 ## Message Format
 
@@ -57,7 +61,7 @@ Note that if the commit is in a non-default branch, the issue will remain open a
 
 ### Notes
 
-- To use the advantages of this commit style you will need a Git client like [Github Desktop](https://desktop.github.com/) that supports emoji's. Otherwise the emoji's will be displayed like this `:smile:` instead of :smile:.  
+- To use the advantages of this commit style you will need a Git client like [Github Desktop](https://desktop.github.com/) that supports emojis. Otherwise the emojis will be displayed like this `:smile:` instead of :smile:.  
 - Read more about official Git formatting guidelines [here](https://git.kernel.org/pub/scm/git/git.git/tree/Documentation/SubmittingPatches?id=HEAD#n133).
 
 ***
