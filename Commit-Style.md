@@ -24,6 +24,9 @@
 :speaker: | `:speaker:` | `log` | add **logging** entries
 :mute: | `:mute:` | `log` | remove **logging **entries
 :round_pushpin: | `:round_pushpin:` | `trigger` | add/update **scripted triggers**
+:scroll: | `:scroll:` | `event` | add/change game **events**
+:books: | `:books:` | `policy` | add/update game **policies**
+:ribbon: | `:ribbon:` | `decision` | add/update game **decisions**
 :game_die: | `:game_die:` | `modifier` | change game modifiers
 :guardsman: | `:guardsman:` | `army` | change military modifiers
 :anchor: | `:anchor:` | `navy | change navy modifiers
@@ -40,5 +43,3 @@
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
 :house: | `:house:` | `building` | change or add building
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
-:scroll: | `:scroll:` | `event` | add/change game event
-:books: | `:books:` | `policy` | game changes affecting policies
