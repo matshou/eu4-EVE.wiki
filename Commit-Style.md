@@ -23,6 +23,7 @@
 :bulb: | `:bulb:` | `document` | write **source code** documentation
 :speaker: | `:speaker:` | `log` | add **logging** entries
 :mute: | `:mute:` | `log` | remove **logging **entries
+:round_pushpin: | `:round_pushpin:` | `trigger` | add/update game **triggers**
 :game_die: | `:game_die:` | `modifier` | change game modifiers
 :guardsman: | `:guardsman:` | `army` | change military modifiers
 :anchor: | `:anchor:` | `navy | change navy modifiers
