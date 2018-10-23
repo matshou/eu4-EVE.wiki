@@ -66,7 +66,7 @@ Note that if the commit is in a non-default branch, the issue will remain open a
 
 ### Notes
 
-- To use the advantages of this commit style you will need a Git client like [Github Desktop](https://desktop.github.com/) that supports emojis. Otherwise the emojis will be displayed like this `:smile:` instead of :smile:.  
+- To use the advantages of this commit style you will need a Git client like [Github Desktop](https://desktop.github.com/) that supports emojis, otherwise the emojis will end up being parsed like strings. 
 - Read more about official Git formatting guidelines [here](https://git.kernel.org/pub/scm/git/git.git/tree/Documentation/SubmittingPatches?id=HEAD#n133).
 
 ***
