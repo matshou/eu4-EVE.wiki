@@ -21,6 +21,8 @@
 :lipstick: | `:lipstick:` | `gui` | customize game GUI
 :memo: | `:memo:` | `document` | write **project** documentation
 :bulb: | `:bulb:` | `document` | write **source code** documentation
+:speaker: | `:speaker:` | `log` | add **logging** entries
+:mute: | `:mute:` | `log` | remove **logging **entries
 :game_die: | `:game_die:` | `modifier` | change game modifiers
 :guardsman: | `:guardsman:` | `army` | change military modifiers
 :anchor: | `:anchor:` | `navy | change navy modifiers
@@ -37,6 +39,5 @@
 :blue_book: | `:blue_book:` | `state` | game changes affecting states
 :house: | `:house:` | `building` | change or add building
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
-:speaker: | `:speaker:` | `log` | update game/mod logging
 :scroll: | `:scroll:` | `event` | add/change game event
 :books: | `:books:` | `policy` | game changes affecting policies
