@@ -11,6 +11,7 @@ Eve follows a custom commit style to provide **standardized workflow**, improved
 
 <footer>
 ```
+### Commit Header
 
 Every commit header should start with up to two emojis indicating the commit's **type** and **subtype** followed by subject text. The _subtype_ emoji should be used sparingly and only in situations where we really need it. Here's a few examples of when to use it:
 
@@ -23,10 +24,22 @@ Format: core methods
 Clean: tax rate code 
 ```
 
+The subject text should follow these formatting guidelines:
+
+- Capitalize first word in `<subject>`.
+- Do not end the first line with a period.
+- Describe your changes in **imperative mood**, as if you are giving orders to the codebase to change its behavior, e.g. "Fix an internal error" instead of "Fixed an internal error". 
+- Try to make sure your explanation can be understood without external resources.
+
+
+### Commit Body
+
 The commit body is used to shortly explain the _what_, _why_ and _how_. Text spanning longer then a couple of lines should be placed in an issue and referenced in the footer. This commit element is optional and should only be used in the following situations:
 
 - The diff log is too complex to quickly communicate the changes. 
 - There is a reason to communicate the motivation behind the changes.
+
+### Commit Footer
 
 The commit footer is used to attach references to issues and other commits:
 
