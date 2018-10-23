@@ -17,15 +17,22 @@ Every commit header should start with up to two emojis indicating the commit's *
 - :arrow_right: :heavy_plus_sign: `Migrating code to a new file`  
 - :children_crossing: :star: `Implement new user feature `
 
-The commit body is used to explain the _why_ and _how_. It is optional and should only be used in the following situations:
-
-- The diff log is too complex to quickly communicate the changes. 
-- There is a reason to communicate the motivation behind the changes.
-
 Alternatively you can write the commit type followed by a semicolon:
 ```
 Format: core methods
 Clean: tax rate code 
+```
+
+The commit body is used to shortly explain the _what_, _why_ and _how_. Text spanning longer then a couple of lines should be placed in an issue and referenced in the footer. This commit element is optional and should only be used in the following situations:
+
+- The diff log is too complex to quickly communicate the changes. 
+- There is a reason to communicate the motivation behind the changes.
+
+The commit footer is used to attach references to issues and other commits:
+
+```
+Resolves: #10
+See: 50b7a68
 ```
 
 # Emoji List
