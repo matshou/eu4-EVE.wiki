@@ -15,7 +15,12 @@ Inspired by [Gitmoji](https://gitmoji.carloscuesta.me/), [Angular Style Conventi
 ```
 ### Commit Header
 
-Every commit header should start with up to two emojis indicating the commit's **type** and **subtype** followed by subject text. The _subtype_ emoji should be used sparingly and only in situations where we really need it. Here's a few examples of when to use it:
+Every commit header should start with up to two emojis indicating the commit's **type** and **subtype** followed by subject text. 
+
+- The _subtype_ emoji should be used sparingly and only in situations where we really need it.
+- When using a _subtype_ always remember to **separate** each emoji with **whitespace** to avoid incorrect parsing.
+
+ Here's a few examples of when to use it:
 
 - :arrow_right: :heavy_plus_sign: `Migrating code to a new file`  
 - :children_crossing: :star: `Implement new user feature `
