@@ -45,12 +45,17 @@ When the commit is implementing complex and important changes the body should pr
 
 ### Commit Footer
 
-The commit footer is used to attach references to issues and other commits:
+The commit footer is used to attach references to issues and other commits. Each footer line should start with designated keywords that represent the reference category followed by a semicolon:
+
+- Use `Resolves` to automatically close an open issue.
+- Use `See` to reference other commits or issues. 
 
 ```
 Resolves: #10
 See: 50b7a68
 ```
+
+Note that if the commit is in a non-default branch, the issue will remain open and the issue will be referenced with a tooltip. Read more about closing issues using keywords on [GitHub](https://help.github.com/articles/closing-issues-using-keywords/).
 
 ### Notes
 
