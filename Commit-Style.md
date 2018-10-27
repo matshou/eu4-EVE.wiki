@@ -107,6 +107,7 @@ Note that if the commit is in a non-default branch, the issue will remain open a
 :beetle: | `:beetle:` | `bugfix` | fix **reported bug**
 :bookmark: | `:bookmark:` | `bookmark` | mark **release** or version **tag**
 :white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
+:horse_racing: | `:horse_racing:` | `performance` | increase performance
 :lipstick: | `:lipstick:` | `gui` | customize **game** GUI
 :icecream: | `:icecream:` | `vanilla` | add vanilla **files**
 :bento: | `:bento:` | `asset` | add/update mod assets
