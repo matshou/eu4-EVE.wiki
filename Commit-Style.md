@@ -104,6 +104,7 @@ Note that if the commit is in a non-default branch, the issue will remain open a
 :star: | `:star:` | `feature` | implement new **framework** feature
 :zap: | `:zap:` | `improvement` | update mod **framework** feature
 :nut_and_bolt: | `:nut_and_bolt:` | `mechanic` | update mod **game mechanic**
+:on: | `:on:` | `switch` | **enable/disable** code or game element
 :beetle: | `:beetle:` | `bugfix` | fix **reported bug**
 :bookmark: | `:bookmark:` | `bookmark` | mark **release** or version **tag**
 :white_check_mark: | `:white_check_mark:` | `test` | add code or game tests
