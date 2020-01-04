@@ -92,7 +92,7 @@ Note that if the commit is in a non-default branch, the issue will remain open a
 :art: | `:art:` | `format` | improve code **format/structure**
 :truck: | `:truck:` | `move` | move or rename files
 :arrow_right: | `:arrow_right:` | `migrate` | move code to new file
-:rewind: | `:rewind:` | `revert` | revert previous commits
+:rewind: | `:rewind:` | `revert` | revert previous set of changes
 :package: | `:package:` | `consolidate` | **combine/merge** files
 :wrench: | `:wrench:` | `config` | configure **mod/define** values
 :pencil2: | `:pencil2:` | `change` | do **minor** code **changes/fixes**
