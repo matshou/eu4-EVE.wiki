@@ -7,7 +7,7 @@
 
 ### Territory
 
-- Developing an estate province increases monthly loyalty gain by <b><span style="color:green">x2.5</span></b> for 3 months.[^1]
+- Developing an estate province increases monthly loyalty gain by <b><span style="color:green">x2.5</span></b> for 3 months.[¹][1]
 - Granting a province to an estate will have the following effects:
 	- Set the minimum local autonomy floor to <b><span style="color:red">20%</span></b>.
 	- Estate gains <b><span style="color:green">2.5</span></b> per % of relative development loyalty.[^2]
@@ -36,7 +36,7 @@ The Burghers nationwide and province modifiers are as follows:
 
 ### Territory
 
-- Developing an estate province increases monthly loyalty gain by <b><span style="color:green">x2.5</span></b> for 3 months.[^1]
+- Developing an estate province increases monthly loyalty gain by <b><span style="color:green">x2.5</span></b> for 3 months.[¹][1]
 - Granting a province to an estate will have the following effects:
   - Set the minimum local autonomy floor to <b><span style="color:red">20%</span></b>.
   - Estate gains <b><span style="color:green">2.5</span></b> per % of relative development loyalty.[^2]
@@ -66,7 +66,7 @@ The Clergy nationwide and province modifiers are as follows:
 
 ### Territory
 
-- Developing an estate province increases monthly loyalty gain by <b><span style="color:green">x2.5</span></b> for 3 months.[^1]
+- Developing an estate province increases monthly loyalty gain by <b><span style="color:green">x2.5</span></b> for 3 months.[¹][1]
 - Granting a province to an estate will have the following effects:
   - Set the minimum local autonomy floor to <b><span style="color:red">20%</span></b>.
   - Estate gains <b><span style="color:green">2.5</span></b> per % of relative development loyalty.[^2]
@@ -101,8 +101,6 @@ The Nobility nationwide and province modifiers are as follows:
 - <b><span style="color:green">+35%</span></b> if country has completed the Religious idea group.
 
 -----------------------------
-[^1]: Calculate monthly loyalty gain using the following formula when loyalty is below 50: `((50-current_loyalty) * (ESTATE_LOYALTY_DECAY_BASE_MAX * 0.01) + ESTATE_LOYALTY_DECAY_BASE_MIN) * (1 + loyalty_gain_modifier)` and `((50-current_loyalty) * (ESTATE_LOYALTY_DECAY_BASE_MAX * 0.01) - ESTATE_LOYALTY_DECAY_BASE_MIN) * (2 - loyalty_gain_modifier) ~ [modifier clamped at 1.75]` when loyalty is above 50.
-
-
+[1]: https://github.com/yooksi/eu4-EVE/wiki/Mechanics#estate-loyalty "Estate loyalty mechanics"
 
 [^2]: For example, a country with 100 development granting a province with 5 development to an estate would gain 12.5% `(province_dev / country_dev * 100) * ESTATE_PROVINCE_HAPPINESS_INCREASE` loyalty with that estate.
