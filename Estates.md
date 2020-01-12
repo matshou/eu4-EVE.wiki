@@ -19,7 +19,7 @@
 ### Loyalty
 
 - <b><span style="color:green">+20%</span></b> if country has completed the <img src="icons/idea_plutocracy_ideas.png" width="35" align="middle">Plutocratic idea group.
-- <b><span style="color:green">+10%</span></b> if country has completed the <img src="icons/idea_trade_ideas.png" width="35" align="middle">Plutocratic idea group.
+- <b><span style="color:green">+10%</span></b> if country has completed the <img src="icons/idea_trade_ideas.png" width="35" align="middle">Trade idea group.
 - <b><span style="color:red">-30%</span></b> if another estate has seized control of the nation.
 
 The Burghers nationwide and province modifiers are as follows:
