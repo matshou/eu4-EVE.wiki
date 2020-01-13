@@ -14,7 +14,7 @@ Here is a list of all modified terrain types and their current province effects:
 
 # Combat Width
 
-Combat width reduction from terrain types was removed in patch 1.19. 
+Combat width reduction from terrain types was removed in patch [1.19](https://eu4.paradoxwikis.com/index.php?title=Land_warfare&diff=84046&oldid=83983). 
 
 > Terrain no longer reduces combat width.
 
