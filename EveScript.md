@@ -35,8 +35,8 @@ A script entry point is an exposed method in script code that gets called by the
 
 ### On Startup
 
-This is an *on-event* entry point that fires from for every country immediately after your load or start a new campaign.
-	⚠️ *Note that It will NOT fire for player when using the loading a game inside an existing campaign.*
+This is an *on-event* entry point that fires from for every country immediately after your load or start a new campaign.  
+⚠️ *Note that It will NOT fire for player when using the loading a game inside an existing campaign.*
 
 <span title="common/on_actions/00_on_actions.txt">📄</span> `on_startup` method in `00_on_actions.txt`
 
@@ -47,9 +47,10 @@ This entry point performs the following actions:
 
 ### Daily Pulse
 
-This is an *interval* entry point that fires once every day for every province that has an active [province triggered modifier](https://github.com/yooksi/eu4-EVE/wiki/Dev-Notes#province-triggered-modifiers). Eve maintains a custom province triggered modifier in all capital provinces which is used to update countries.
+This is an *interval* entry point that fires once every day for every province that has an active [province triggered modifier](https://github.com/yooksi/eu4-EVE/wiki/Dev-Notes#province-triggered-modifiers).  
+Eve maintains a custom province triggered modifier in all capital provinces which is used to update countries.
 
-<span title="common/province_triggered_modifiers/eve_prov_triggered_mods">📄</span> `capital_province` block in `eve_prov_triggered_mods.txt`
+<span title="common/province_triggered_modifiers/eve_prov_triggered_mods">📄</span> `capital_province` block in `eve_prov_triggered_mods.txt`
 
 This entry point calls the following method: `core.on_daily_pulse = yes`
 
