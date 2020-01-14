@@ -20,7 +20,7 @@ The conclusion here is that this will only affect GUI values and log print comma
 
 ### Variable Arithmetic Triggers
 These types of variable formats are used within triggers to export variables whilst in a trigger scope. To demonstrate the potential and limitations of this format here's a moderately complex example of checking if raising the current vassal tax income for some calculated value will exceed _100%_:
- 
+
 ```
 variable_arithmetic_trigger = {
 
@@ -85,3 +85,21 @@ With that said Cookifier clearly sounds like a preferred choice for most people,
 - Regex does not work with multi-line queries (Exuberant Ctags).
 
 Current implementation can be seen [here](https://github.com/yooksi/eu4-EVE/issues/28).
+
+***
+
+### Province Triggered Modifiers
+
+Province triggered modifier is a type of modifier that applies itself automatically to any province to which it was assigned to whenever it's predefined conditions are met. Province triggered modifier scripts need to be placed in   `common/province_triggered_modifiers` directory in order for them to work.
+
+Before the modifier can affect a province it has to be added to it:
+
+- To add the modifier to a province call `add_province_triggered_modifier` from province scope which will add the designated province triggered modifier to a province for an infinite duration of time. 
+
+- To remove the modifier from a province call `remove_province_triggered_modifier` from province scope. 
+
+Once the modifier has been added to the province it will behave in the following way:
+
+- Visibility depends on whether `potential` conditions are met.
+- Modifiers being active depends on whether `potential`  and `trigger` conditions are met.
+- `on_activation` block will be called once every day as long as the modifier is active.
