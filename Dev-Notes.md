@@ -65,7 +65,7 @@ Read more about variable arithmetic triggers on the [paradoxwikis](https://eu4.p
 
 ### AI Factor
 
-According to this [comment] on Reddit AI factor modifiers are multiplicative when applied to the base factor:
+According to this [comment](https://www.reddit.com/r/EU4mods/comments/9pm438/help_ai_will_do_modifiers/e82xyg0/) on Reddit AI factor modifiers are multiplicative when applied to the base factor:
 
 > all the modifiers are multiplied together to get the final result for what chance the AI has to take an idea set. To take the vanilla innovative for example; if an AI has say, 25 cities, then it has 1 * 0.3 * 2 = 0.6 weightto take innovative. The 0.6 isn't a dead 60% chance to take the idea set though, it's just the value of the weight that the AI will add up with all the other ideas sets and then choose from. 
 
