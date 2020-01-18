@@ -117,7 +117,7 @@ Note that if the commit is in a non-default branch, the issue will remain open a
 :bulb: | `:bulb:` | `document` | write **source code** documentation
 :speech_balloon: | `:speech_balloon:` | `localisation` | update localisation **text**
 :speaker: | `:speaker:` | `log` | add **logging** entries
-:mute: | `:mute:` | `log` | remove **logging **entries
+:mute: | `:mute:` | `log` | remove **logging** entries
 :round_pushpin: | `:round_pushpin:` | `trigger` | add/update **scripted triggers**
 :scroll: | `:scroll:` | `event` | add/change game **events**
 :books: | `:books:` | `policy` | add/update game **policies**
