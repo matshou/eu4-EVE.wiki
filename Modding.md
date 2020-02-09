@@ -1,10 +1,4 @@
-# EVE 
-
-# Vanilla
-
-## Estate
-
-### Estate loyalty  
+## Estate Loyalty  
 
 > Loyalty is a measure of how willing the estate is to aid in the nation's government. It is a modifier that decays slowly towards its base value of 50. The speed of decay depends on how further from 50 it is (further = faster) and on any other loyalty decay speed modifiers present at the time
 
@@ -43,3 +37,7 @@ positive_loyalty_gain = (-0.07 - 0.10) * (2 - 1.75) -> -0.17
 
 -- Do not use this formula because the loyalty is a positive value
 -- negative_loyalty_gain = 
+
+```
+
+----
