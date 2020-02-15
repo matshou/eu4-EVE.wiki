@@ -52,7 +52,7 @@ This is a complete list of personality effect keywords found in `ruler_personali
 | `building_budget_multiplier`        | Float   | *Spend more money on buildings.*[^1]                   |
 | `custom_ai_explanation`             | String  | *Display a custom explanation.*                        |
 | `different_religion_war_multiplier` | Float   | *Be more hostile to other religions.*[^2]              |
-| `easy_war_chance_multiplier`        | Float   | *Prefer to pick on someone their own size.*[^3]        |
+| `easy_war_chance_multiplier`        | Float   | *Prefer to go to war with weaker countries.*[^3]       |
 | `enemy_strength_multiplier`         | Float   | *Overestimate enemy strength.*                         |
 | `fair_fights`                       | Boolean | *Prefer to pick on someone their own size.*            |
 | `gift_chance`                       | Integer | *Send gifts more often.*                               |
@@ -90,7 +90,7 @@ This is a complete list of personality effect keywords found in `ruler_personali
 | `wants_sell_provinces`              | Boolean | *Sell their provinces to pay for their debts.*         |
 | `wants_sell_ships`                  | Boolean | *Be more likely to sell ships.*                        |
 | `wants_threaten_war`                | Boolean | *Threaten war far more often.*                         |
-| `war_chance_multiplier`             | Float   | *Start one-sided wars.*[^4]                            |
+| `war_chance_multiplier`             | Float   | *Be more likely to start wars.*                        |
 
 📔 *Note that all descriptions listed above are relating to positive values.*
 
@@ -99,6 +99,5 @@ This is a complete list of personality effect keywords found in `ruler_personali
 [^1]: Multiplier affects building budget making AI spend more or less of their budget on buildings. 
 [^2]: Determines how likely the AI is to declare wars against different religions.
 [^3]: Determines how likely the AI is to declare wars on weaker targets.
-[^4]: Presumably be more likely to declare wars in general resulting in more one-sided wars.
 [^5]: Not really sure if this includes looting provinces.
 [^6]: Also gives special objectives when starting wars (2× war priority on primitives).
