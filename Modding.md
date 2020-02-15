@@ -66,7 +66,7 @@ This is a complete list of personality effect keywords found in `ruler_personali
 | `other_ai_war_chance_multiplier`    | Float   | *Other AI are more likely to declare war on them.*[^4] |
 | `peace_desire`                      | Integer | *Be less stubborn to surrender in a war.*              |
 | `random_insults`                    | Boolean | *Insult you at random times.*                          |
-| `razing`                            | Boolean | *Love to raze and plunder*.[^5]                        |
+| `razing`                            | Boolean | *Love to raze and plunder*.[^4]                        |
 | `royal_marriage_acceptance`         | Integer | *Be more likely to marry.*                             |
 | `send_warning_desire`               | Integer | *Be more likely to use the send warning action.*       |
 | `static`                            | Boolean | *Makes `nation_designer_cost` not scale with age etc.* |
@@ -76,7 +76,7 @@ This is a complete list of personality effect keywords found in `ruler_personali
 | `wants_avoid_loans`                 | Boolean | *Avoid taking loans at any price.*                     |
 | `wants_avoid_ugly_borders`          | Boolean | *Try to avoid ugly map borders*.                       |
 | `wants_betray_allies`               | Boolean | *Betray their allies without second thoughts.*         |
-| `wants_colonies`                    | Boolean | *Seek to establish colonies with greater intent.*[^6]  |
+| `wants_colonies`                    | Boolean | *Seek to establish colonies with greater intent.*[^5]  |
 | `wants_condottieri`                 | Boolean | *Prefer to use condottieri.*                           |
 | `wants_debase`                      | Boolean | *Debase their currency more frequently.*               |
 | `wants_disclose_attack`             | Boolean | *Disclose their attack plans ahead of time.*           |
@@ -99,5 +99,5 @@ This is a complete list of personality effect keywords found in `ruler_personali
 [^1]: Multiplier affects building budget making AI spend more or less of their budget on buildings. 
 [^2]: Determines how likely the AI is to declare wars against different religions.
 [^3]: Determines how likely the AI is to declare wars on weaker targets.
-[^5]: Not really sure if this includes looting provinces.
-[^6]: Also gives special objectives when starting wars (2× war priority on primitives).
+[^4]: Not really sure if this includes looting provinces.
+[^5]: Also gives special objectives when starting wars (2× war priority on primitives).
